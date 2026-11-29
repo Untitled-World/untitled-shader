@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-shader",
+  "kind": "shader",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-shader/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-shader/",
+  "status": "bundle-only"
+}
